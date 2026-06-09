@@ -15,7 +15,7 @@ In other words: use this repository to understand and reproduce the method, then
 
 ## What is Brio?
 
-Brio is a sovereign, collaborative generative-AI platform developed by JustAI. In this repository, the critique–revision and answer-generation calls are sent to a Brio endpoint, which serves the underlying model (here, Qwen3-VL-30B-A3B-Thinking). More information: https://brio.now/
+Brio is a sovereign, collaborative generative-AI platform developed by JustAI. In this repository, the critique–revision and answer-generation calls are sent to a Brio endpoint, which serves the underlying model (here, Qwen3-VL-30B-A3B-Thinking). More information: [https://brio.now/](https://brio.now/)
 
 If you do not have access to Brio, replace the Brio request calls in `src/main.py` with calls to whichever API or local runtime serves your chosen model.
 
