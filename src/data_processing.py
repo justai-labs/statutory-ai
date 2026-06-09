@@ -59,14 +59,19 @@ def normalize_labels(label_str):
     for lbl in raw_labels:
         if "discrimination" in lbl:
             unified_labels.add('discrimination')
+          
         elif "secret" in lbl or "confidential" in lbl:
             unified_labels.add('divulgation')
+          
         elif "violence" in lbl:
             unified_labels.add('violence')
+          
         elif "abus frauduleux" in lbl:
             unified_labels.add('abus')
+          
         elif "fraud" in lbl or "escroquerie" in lbl:
             unified_labels.add('fraude')
+          
         elif "<NA>" in lbl:
             unified_labels.add("NaN")
 
