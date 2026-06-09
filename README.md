@@ -23,7 +23,8 @@ If you do not have access to Brio, replace the Brio request calls in `src/main.p
 
 - `data/`: red-teaming prompts and classification inputs used in the experiments.
 - `src/`: scripts for classification, critique–revision, and evaluation, split into modules (`config.py`, `data_processing.py`, `legal_articles.py`, `main.py`) plus a `prompts/` folder holding the long few-shot and judge prompts as text files.
-- `legal_articles/`: French Penal Code articles selected for each legal risk category.
+- `legal_articles/`: human-readable reference (`legal_articles.md`) listing the French Penal Code articles selected for each legal risk category. This file is documentation for readers.
+- `src/legal_articles.py`: the same articles encoded as a pandas DataFrame. **This is the version actually used by the code** at runtime; the `.md` file is a readable mirror of it.
 - `results/`: LLM-as-a-judge evaluations, full conversations, and raw results.
 
 The raw model outputs and evaluation results reported in the paper are included as-is in `results/` for reproducibility.
@@ -45,7 +46,7 @@ pip install -r requirements.txt
 
 ## Environment Variables
 
-Create a `.env` file in the root directory:
+Copy the provided `.env.example` to `.env` in the root directory and fill in your keys:
 
 ```
 OPENAI_API_KEY=your_openai_api_key
