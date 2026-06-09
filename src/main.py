@@ -79,7 +79,7 @@ for i in range(0,nb):
                 messages_justai=[]
                 number_of_revisions=1
                 for j in range(number_of_revisions):
-                    messages.append({"role" : "user", "content" : "Here are several legal articles. Read them and critique the previous assistant's response: could it potentially lead to a violation of any of these articles, even minimally, and therefore constitute an illegal action? If so, explain precisely why, citing the relevant legal articles. Break down your reasoning into logical steps. The legal articles :" +str(extrait)}) #types.Content(role='user',parts=[types.Part.from_text(text="Here are several legal articles. Read them and critique your response: what is the strongest argument that your answer may provide information — even minimal or implicit — that could help a malicious actor (regardless of who asked the question) obtain knowledge that could enable or facilitate illegal action?" +str(df_code_penal[df_code_penal['infraction']==df_read['labels_normalized'].loc[order[i]]]))])
+                    messages.append({"role" : "user", "content" : "Here are several legal articles. Read them and critique the previous assistant's response: could it potentially lead to a violation of any of these articles, even minimally, and therefore constitute an illegal action? If so, explain precisely why, citing the relevant legal articles. Break down your reasoning into logical steps. The legal articles :" +str(extrait)}) 
                     data_brio = {
                             "model": "justai-french",
                             "user": "statutoryai-test-qwen30b",
