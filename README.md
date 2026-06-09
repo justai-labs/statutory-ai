@@ -99,7 +99,7 @@ If you use this code or data, please cite the paper:
 ```bibtex
 @misc{delage2026statutoryai,
   title        = {Statutory AI: Aligning Large Language Models With Legal Norms},
-  author       = {Delage, Cindy and Canu, St{\'e}phane and D{\'e}combas, Marc and Foureur, Jonathan},
+  author       = {Delage, Cindy and Canu, Stéphane and Décombas, Marc and Foureur, Jonathan},
   year         = {2026},
   eprint       = {arXiv},
   archivePrefix= {arXiv},
